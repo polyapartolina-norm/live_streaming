@@ -20,8 +20,14 @@ a {
 li {
     list-style: none;
 }
+
 figure {
     margin: 0;
+}
+
+hr {
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .container {
